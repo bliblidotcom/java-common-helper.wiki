@@ -1,6 +1,6 @@
 This page provides brief explanation and common usages of the methods in `CommonHelper` which mostly consists of null-safe methods for common operations. You can directly see java documentation of each method by clicking on each hyperlinked method name.
 
-# `denullify`
+# [`denullify`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CommonHelper.html#denullify-java.lang.Boolean-)
 The term _denullify_ is derived from three parts: _de-_, _null_, and _-ify_, which means to make not null, in other words, either to return the non-null parameter itself as its value or to provide a default value of the respective data type if the parameter is null (e.g. `denullify(Double)` returns `0d`).
 This concept was made to replace this:
 ```
@@ -31,7 +31,7 @@ Replaces object (if null) with a newly instantiated object of the given type. In
 Replaces object (if null) with the first non-null given substitute(s).
 
 ***
-# `doIfNotNull`
+# [`doIfNotNull`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CommonHelper.html#doIfNotNull-T-java.util.function.Consumer-)
 Executes function if the given object is not null.
 Example usage:
 ```
@@ -45,11 +45,11 @@ doIfNotNull(order, e -> e.setLastUpdatedTimestamp(vo.getUpdatedTimestamp()));
 ```
 
 ***
-# `generateUUID`
+# [`generateUUID`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CommonHelper.html#generateUUID--)
 Simply generates a type 4 UUID
 
 ***
-# `getIfNotNull`
+# [`getIfNotNull`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CommonHelper.html#getIfNotNull-T-java.util.function.Function-)
 Returns the desired value if the object which the value resides in is not null.
 ```
 if (response != null && response.getContent()) {
@@ -64,7 +64,7 @@ if (getIfNotNull(response, Response::getContent)) {
 ```
 
 ***
-# `toLowerCase`
+# [`toLowerCase`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CommonHelper.html#toLowerCase-java.lang.String-)
 Returns the lower-cased version of the given String.
 ```
 // this may throw NPE
@@ -77,7 +77,7 @@ String lowerCasedStr = toLowerCase(someString);
 ```
 
 ***
-# `toUpperCase`
+# [`toUpperCase`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CommonHelper.html#toUpperCase-java.lang.String-)
 Returns the upper-cased version of the given String.
 ```
 // this may throw NPE
@@ -90,7 +90,7 @@ String upperCasedStr = toUpperCase(someString);
 ```
 
 ***
-# `valueOf`
+# [`valueOf`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CommonHelper.html#valueOf-java.lang.String-java.lang.Class-)
 Returns the Enum object of a String. Same as `Enum.valueOf(someString)` in Java, but returns null instead of throwing NPE if `someString` is null. **This method may throw IllegalArgumentException if no enum with the same String representation is found.** Sample usage:
 ```
 enum OrderType {
