@@ -3,7 +3,6 @@ This page provides brief explanation and sample usages of `DateHelper`. You can 
 # Table of Contents
 * [`TimeUnit`](#timeunit)
 * [`TimeComparator`](#timecomparator)
-* [`CommonDateTimePatterns`](#commondatetimepatterns)
 * [`add`](#add)
 * [`is`](#is)
 * [`minus`](#minus)
@@ -33,9 +32,6 @@ It consists of these values:
 * `NOT_EQUAL_TO`
 * `AFTER`
 * `AFTER_OR_EQUAL_TO`
-
-***
-## `CommonDateTimePatterns`
 
 ***
 ## [`add`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/DateHelper.html#add-java.util.Date-int-com.blibli.oss.common.helper.DateHelper.TimeUnit-)
