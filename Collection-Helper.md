@@ -1,6 +1,22 @@
 This page consists of brief explanation and sample usages of the methods in `CollectionHelper`. You can see more details on each method by clicking on each hyperlinked method name.
 
-# [`addToList`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#addToList-java.util.List-T...-)
+# Table of Contents
+* [`addToList`](#addtolist)
+* [`findInCollection`](#findincollection)
+* [`forEach`](#foreach)
+* [`isEmpty(Collection)`](#isempty-collection)
+* [`isEmpty(Map)`](#isempty-map)
+* [`isInCollection`](#isincollection)
+* [`isInEnumSet`](#isinenumset)
+* [`isNotEmpty(Collection)`](#isnotempty-collection)
+* [`isNotEmpty(Map)`](#isnotempty-map)
+* [`sanitize(Collection)`](#sanitize-collection)
+* [`sanitize(Map)`](#sanitize-map)
+* [`sizeOf`](#sizeof)
+* [`toList`](#tolist)
+* [`toSet`](#toset)
+
+## [`addToList`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#addToList-java.util.List-T...-)
 Adds the given element(s) to the given list. Initiates a new `ArrayList` if the list is null.
 ```
 List<String> validOrderIds = null;
@@ -17,7 +33,7 @@ for (Order validOrder : validOrders) {
 ```
 
 ***
-# [`findInCollection`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#findInCollection-java.util.Collection-java.util.function.Predicate-)
+## [`findInCollection`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#findInCollection-java.util.Collection-java.util.function.Predicate-)
 Finds the first element in the given collection that satisfies the given predicate.
 ```
 for (Order order : orders) {
@@ -33,7 +49,7 @@ doIfNotNull(order, e -> e.setExpired(true);
 ```
 
 ***
-# [`forEach`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#forEach-java.lang.Iterable-java.util.function.Consumer-)
+## [`forEach`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#forEach-java.lang.Iterable-java.util.function.Consumer-)
 Executes the given function on the given collection.
 ```
 if (orders != null) {
@@ -53,7 +69,7 @@ forEach(orders, order -> {
 ```
 
 ***
-# [`isEmpty`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#isEmpty-java.util.Collection-) (Collection)
+## [`isEmpty`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#isEmpty-java.util.Collection-) (Collection)
 Checks whether the given collection is empty.
 ```
 if (order.getOrderItems() == null || order.getOrderItems().isEmpty()) {
@@ -68,7 +84,7 @@ if (isEmpty(order.getOrderItems()) {
 ```
 
 ***
-# [`isEmpty`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#isEmpty-java.util.Map-) (Map)
+## [`isEmpty`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#isEmpty-java.util.Map-) (Map)
 ```
 if (someMap == null || someMap.isEmpty()) {
   ...
@@ -82,7 +98,7 @@ if (isEmpty(someMap)) {
 ```
 
 ***
-# [`isInCollection`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#isInCollection-T-java.util.Collection-)
+## [`isInCollection`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#isInCollection-T-java.util.Collection-)
 Determines whether the specified element is in the given collection. Comparison is done by invoking `.equals()` on the element and all the elements inside the collection.
 ```
 SomeClass targetObj;
@@ -99,7 +115,7 @@ return isInCollection(targetObj, someCollection);
 ```
 
 ***
-# [`isInEnumSet`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#isInEnumSet-E-E...-)
+## [`isInEnumSet`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#isInEnumSet-E-E...-)
 Determines whether the specified enum is in the given EnumSet. Comparison is done by invoking `.equals()` on the enum and all the elements inside the EnumSet.
 ```
 EnumSet.of(OrderType.RETAIL, OrderType.FLIGHT).contains(OrderType.FLIGHT);
@@ -110,15 +126,15 @@ isInEnumSet(OrderType.FLIGHT, OrderType.RETAIL, OrderType.FLIGHT);
 ```
 
 ***
-# [`isNotEmpty`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#isNotEmpty-java.util.Collection-) (Collection)
+## [`isNotEmpty`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#isNotEmpty-java.util.Collection-) (Collection)
 Negation of [`isEmpty`]
 
 ***
-# [`isNotEmpty`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#isNotEmpty-java.util.Map-) (Map)
+## [`isNotEmpty`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#isNotEmpty-java.util.Map-) (Map)
 Negation of [`isEmpty`]
 
 ***
-# [`sanitize`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#sanitize-java.util.Collection-) (Collection)
+## [`sanitize`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#sanitize-java.util.Collection-) (Collection)
 Removes null elements from the collection.
 Given a list
 ```
@@ -139,7 +155,7 @@ sanitize(list);
 ```
 
 ***
-# [`sanitize`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#sanitize-java.util.Map-)
+## [`sanitize`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#sanitize-java.util.Map-) (Map)
 Removes elements with either null key or null value.
 Given a map:
 ```
@@ -166,7 +182,7 @@ sanitize(map);
 ```
 
 ***
-# [`sizeOf`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#sizeOf-java.util.Collection-)
+## [`sizeOf`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#sizeOf-java.util.Collection-)
 Simply returns the size of the collection.
 ```
 int listSize = 0;
@@ -180,7 +196,7 @@ int listSize = sizeOf(list);
 ```
 
 ***
-# [`toList`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#toList-T...-)
+## [`toList`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#toList-T...-)
 Creates a new `ArrayList` and populates it with the specified elements.
 ```
 List<String> validIds = new ArrayList<>();
@@ -194,7 +210,7 @@ List<String> validIds = toList("id1", "id2", null); // validIds has 2 elements
 ```
 
 ***
-# [`toSet`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#toSet-T...-)
+## [`toSet`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#toSet-T...-)
 Creates a new `HashSet` and populates it with the specified elements.
 ```
 Set<String> validIds = new HashSet<>();
