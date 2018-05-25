@@ -6,13 +6,13 @@ This page provides brief explanation and sample usages of `NumberHelper`. You ca
 * [`parse`](#parse)
 
 ***
-# [`ParseMode`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/NumberHelper.ParseMode.html)
+## [`ParseMode`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/NumberHelper.ParseMode.html)
 This is used to for parsing to determine whether to propagate exception thrown during the operation or suppress it. This is used by [`parseDouble()`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/NumberHelper.html#parseDouble-java.lang.String-com.blibli.oss.common.helper.NumberHelper.ParseMode-), [`parseInt()`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/NumberHelper.html#parseInt-java.lang.String-com.blibli.oss.common.helper.NumberHelper.ParseMode-), [`parseLong()`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/NumberHelper.html#parseLong-java.lang.String-com.blibli.oss.common.helper.NumberHelper.ParseMode-).
 * [`STRICT`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/NumberHelper.ParseMode.html#STRICT)
 * [`SUPPRESS_EXCEPTION`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/NumberHelper.ParseMode.html#SUPPRESS_EXCEPTION)
 
 ***
-# [`is`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/NumberHelper.html#is-java.math.BigDecimal-com.blibli.oss.common.helper.constants.Comparator-java.math.BigDecimal-)
+## [`is`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/NumberHelper.html#is-java.math.BigDecimal-com.blibli.oss.common.helper.constants.Comparator-java.math.BigDecimal-)
 See javadoc for conditions based on which this method may return false. This operation supports the following data types:
 * [BigDecimal](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/NumberHelper.html#is-java.math.BigDecimal-com.blibli.oss.common.helper.constants.Comparator-java.math.BigDecimal-)
 * [Double](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/NumberHelper.html#is-java.lang.Double-com.blibli.oss.common.helper.constants.Comparator-java.lang.Double-)
@@ -39,7 +39,7 @@ is(amount3, GTE, amount2);
 ```
 
 ***
-# [`parse`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/NumberHelper.html#parseDouble-java.lang.String-com.blibli.oss.common.helper.NumberHelper.ParseMode-)
+## [`parse`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/NumberHelper.html#parseDouble-java.lang.String-com.blibli.oss.common.helper.NumberHelper.ParseMode-)
 Parses the given string as number. May throw `NumberFormatException` if `ParseMode` is `STRICT`. **Never returns null. Always returns default value of the data type or the value itself.**
 This operation supports the following data types:
 * [`Double`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/NumberHelper.html#parseDouble-java.lang.String-com.blibli.oss.common.helper.NumberHelper.ParseMode-)
