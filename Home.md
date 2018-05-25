@@ -4,6 +4,7 @@ Java Common Helper was created with readability in mind. The goal is to reduce b
 # Release Notes
 
 # Table of Contents
+* [Constants & Enum](Constants-&-Enum)
 * [Common Helper](Common-Helper)
 * [Collection Helper](Collection-Helper)
 * [Date Helper](Date-Helper)
