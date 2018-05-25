@@ -1,5 +1,11 @@
 This page provides brief explanation and sample usages of `NumberHelper`. You can see more details on each method by clicking on each hyperlinked method name.
 
+# Table of Contents
+* [`ParseMode`](#parsemode)
+* [`is`](#is)
+* [`parse`](#parse)
+
+***
 # [`ParseMode`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/NumberHelper.ParseMode.html)
 This is used to for parsing to determine whether to propagate exception thrown during the operation or suppress it. This is used by [`parseDouble()`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/NumberHelper.html#parseDouble-java.lang.String-com.blibli.oss.common.helper.NumberHelper.ParseMode-), [`parseInt()`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/NumberHelper.html#parseInt-java.lang.String-com.blibli.oss.common.helper.NumberHelper.ParseMode-), [`parseLong()`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/NumberHelper.html#parseLong-java.lang.String-com.blibli.oss.common.helper.NumberHelper.ParseMode-).
 * [`STRICT`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/NumberHelper.ParseMode.html#STRICT)
