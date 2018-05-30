@@ -1,8 +1,6 @@
 This page provides brief explanation and sample usages of `DateHelper`. You can see more details on each method by clicking on each hyperlinked method name.
 
 # Table of Contents
-* [`TimeUnit`](#timeunit)
-* [`TimeComparator`](#timecomparator)
 * [`add`](#add)
 * [`is`](#is)
 * [`minus`](#minus)
@@ -11,27 +9,6 @@ This page provides brief explanation and sample usages of `DateHelper`. You can 
 * [`toDate`](#todate)
 * [`toMilliseconds`](#tomilliseconds)
 * [`toString`](#tostring)
-
-***
-## `TimeUnit`
-is an enum to determine time unit which is used in [`add()`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/DateHelper.html#add-java.util.Date-int-com.blibli.oss.common.helper.DateHelper.TimeUnit-), [`minus()`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/DateHelper.html#minus-java.util.Date-int-com.blibli.oss.common.helper.DateHelper.TimeUnit-), and [`toMilliseconds()`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/DateHelper.html#toMilliseconds-long-com.blibli.oss.common.helper.DateHelper.TimeUnit-).
-It consists of these values:
-* `MILLISECONDS`
-* `SECONDS`
-* `MINUTES`
-* `HOURS`
-* `DAYS`
-
-***
-## `TimeComparator`
-is an enum which can be used to compare time, as used in [`is()`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/DateHelper.html#is-java.util.Date-com.blibli.oss.common.helper.DateHelper.TimeComparator-java.util.Date-).
-It consists of these values:
-* `BEFORE`
-* `BEFORE_OR_EQUAL_TO`
-* `EQUAL_TO`
-* `NOT_EQUAL_TO`
-* `AFTER`
-* `AFTER_OR_EQUAL_TO`
 
 ***
 ## [`add`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/DateHelper.html#add-java.util.Date-int-com.blibli.oss.common.helper.DateHelper.TimeUnit-)
