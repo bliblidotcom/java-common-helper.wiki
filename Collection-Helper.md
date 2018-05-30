@@ -127,11 +127,11 @@ isInEnumSet(OrderType.FLIGHT, OrderType.RETAIL, OrderType.FLIGHT);
 
 ***
 ## [`isNotEmpty`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#isNotEmpty-java.util.Collection-) (Collection)
-Negation of [`isEmpty`]
+Negation of [`isEmpty`](#isempty-collection)
 
 ***
 ## [`isNotEmpty`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#isNotEmpty-java.util.Map-) (Map)
-Negation of [`isEmpty`]
+Negation of [`isEmpty`](#isempty-map)
 
 ***
 ## [`sanitize`](https://bliblidotcom.github.io/java-common-helper/com/blibli/oss/common/helper/CollectionHelper.html#sanitize-java.util.Collection-) (Collection)
