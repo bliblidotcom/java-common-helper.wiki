@@ -3,9 +3,10 @@ Java Common Helper was created with readability in mind. The goal is to reduce b
 
 # Notes
 This library was built using JDK 1.8 and uses these 3rd-party libraries:
-* Apache Commons Lang3
-* Joda Time
-* JUnit
+* [Apache Commons Lang3](https://commons.apache.org/proper/commons-lang/)
+* [Halkeye's Codacy Maven Plugin](https://github.com/halkeye/codacy-maven-plugin)
+* [Joda Time](http://www.joda.org/joda-time/)
+* [JUnit](https://junit.org/junit4/)
 
 # Release Notes
 
